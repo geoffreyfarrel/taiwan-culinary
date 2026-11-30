@@ -94,7 +94,7 @@ CSS = `css/style.css`.
 | `<div class="radio-group">` | Groups the radio buttons in a box; a `<p>` inside gives the question | Home, 甜點, 各地 |
 | `<textarea rows>` | A multi-line text box; `rows` sets its height | Home, 甜點, 各地 |
 | `<button type="submit">` | The button that submits the form | Home, 甜點, 各地 |
-| `<button type="reset">` | The button that clears every field back to its starting value | 甜點, 各地 |
+| `<button type="reset">` | The button that clears every field back to its starting value; styled as the secondary button (`class="button button-secondary"`, two classes at once) | 甜點, 各地 |
 | `placeholder` | Light hint text shown in an empty field, gone once you type | 甜點, 各地 |
 
 ## HTML — accessibility attributes
@@ -132,6 +132,7 @@ CSS = `css/style.css`.
 | `margin-top` / `margin-bottom` / `margin-right` | Margin on just one side | Headings, sections, cards, labels |
 | `padding` | Space inside an element, between its content and its border | Header, main, cards, table cells, inputs |
 | `border` | A line around an element: width, style, color | Cards, table cells, inputs |
+| `border-color` | Changes only the color of an existing border | `.button:hover` |
 | `border-top` / `border-bottom` | A line on one side only | Header, footer |
 | `border-radius` | Rounds the corners | Cards, intro, images, inputs, button |
 | `border-collapse` | `collapse` merges the borders of neighboring table cells into one line | `table` |

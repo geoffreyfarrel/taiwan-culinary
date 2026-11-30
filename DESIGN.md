@@ -16,10 +16,10 @@ is kept at a beginner level, so values are written directly in each rule (no CSS
 
 | Value | Name | Used for |
 | --- | --- | --- |
-| `#b91c1c` | Red (brand) | Links, `h3`, intro fill, table header, button |
+| `#b91c1c` | Red (brand) | Links, `h3`, intro fill, table header, primary button; secondary button text and border |
 | `#991b1b` | Dark red | Link and button hover |
 | `#ffffff` | White | Header, footer, cards, TOC, table, form; text on red |
-| `#fef2f2` | Light pink | Nav hover, table group rows |
+| `#fef2f2` | Light pink | Nav hover, table group rows, secondary button hover |
 | `#fffbf7` | Cream | Page background |
 | `#fecaca` | Pink border | All borders and dividers |
 | `#450a0a` | Red-brown | Body text |
@@ -61,6 +61,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | 12px radius | Cards, intro, TOC, form |
 | 20px radius | Button |
 | 1px solid `#fecaca` | Cards, TOC, table cells, inputs, form, footer top |
+| 1px solid `#b91c1c` | Both buttons, so they are the same height (dark red on primary hover) |
 
 ## Breakpoints
 
@@ -85,4 +86,5 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Table group row (`.table-group`) | Light pink fill, red text |
 | Form | White bordered panel with 32px padding |
 | Input | Full width, 1px border, 6px corners |
-| Button | Red, rounded, white text; on hover darker red and 105%, on click 95%, over 0.2s |
+| Primary button (`.button`) | Red, rounded, white text; on hover darker red and 105%, on click 95%, over 0.2s. For the main action (submit) |
+| Secondary button (`.button button-secondary`) | Same shape and motion; white, red text, 1px red border, light pink on hover. For the lesser action (reset) |
