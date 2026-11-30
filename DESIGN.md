@@ -85,4 +85,4 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Table group row (`.table-group`) | Light pink fill, red text |
 | Form | White bordered panel with 32px padding |
 | Input | Full width, 1px border, 6px corners |
-| Button | Red, rounded, white text, darker red on hover |
+| Button | Red, rounded, white text; on hover darker red and 105%, on click 95%, over 0.2s |
