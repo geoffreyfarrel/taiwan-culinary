@@ -10,6 +10,70 @@ session — it records what the code cannot say for itself.
 
 ---
 
+## 2026-11-30 — Partner's revised topic 3-4 pages, in the site design
+
+**Did:** Replaced `pages/sweet.html` and `pages/food.html` with the partner's new versions, rebuilt
+on the topic-page skeleton: shared header and menu, `.intro` with the `h1`, `.toc`, `.card-list`
+of `.card` articles with each photo in a `figure`, a captioned table (`thead`, `scope`; sweet.html
+groups 飲料/甜品 with `.table-group` colspan rows instead of her category column), her store
+links, and her survey as a real `form method="post"` with `.form-field` and `.radio-group`. Her
+`<style>` blocks, inline styles, and emojis are gone; star ratings became "5 顆星". No CSS changed.
+
+**Why:** User first said not to touch her HTML or CSS, then asked for the pages to follow the
+design. Read together: her content stays, the structure and look are ours, and `style.css` is not
+edited (every class used already existed). Files matched by `<title>`, not filename: her "saved
+from" comments show she saved each one under the other page's name.
+
+**Watch out:** She sent "Save page as" HTML; its `…_files/` folders (images, her CSS) were never
+delivered, not even in the zips in Downloads. Images use the public URLs they came from, matched by
+`alt`; they are hotlinked from shop and blog sites, not freely licensed. Her 檸檬愛玉 card text
+describes 仙草, and 九份芋圓 repeats 愛玉's table description; left as hers. food.html's survey
+question 2 has a single radio choice, also hers.
+
+**Footer back:** User asked for a simple footer on every page: `&copy; 2026 台灣美食`. It is
+white with a pink top border and muted 14px text, so it matches the header rather than the old dark
+footer (whose colors are no longer in `DESIGN.md`). The year is typed in; change it on all five pages.
+
+**Card hover:** User asked for food cards to scale up on hover: `.card:hover` uses
+`transform: scale(1.03)` with a `0.2s` transition on `.card`. This breaks the beginner-CSS ban on
+transforms and transitions, so `CODINGSTYLE.md` records it as the one exception. It applies to
+every `.card`, home page topic cards included.
+
+**Video:** User reported the night-market video would not play: `videos/night-market.mp4` had
+never existed. Added `videos/night-market.webm` (12 MB, 480p VP9, 91s), Commons' 480p transcode of
+"20251106 213507 Shengli night market walk video2commons.webm" (Shengli night market, Taichung,
+CC0, so no credit needed). Source type changed to `video/webm`. Rejected: the 360p `.mov` transcode
+(mp4v codec, browsers will not play it), the Raohe vlog (CC BY, needs credit, 90 MB), and the Hualien
+clip (CC BY-SA, 15s). Passers-by's faces are visible in the video. The poster image is still the
+old photo, not a frame of this video.
+
+**Button press:** User first asked for AJAX to show a successful POST, then cancelled it and asked
+for simple transform CSS instead; still no JavaScript. `.button` grows on hover (`scale(1.05)`) and
+presses in on click (`:active`, `scale(0.95)`). It gives click feedback only: there is no success
+message, since nothing handles the POST.
+
+**Button colors:** User asked for different primary and secondary button colors. Submit stays red
+(`.button`); reset buttons add `.button-secondary` (white, red text and red border, light pink
+hover). Only the partner pages have reset buttons. A red border is the one border not in `#fecaca`.
+
+**Intro corners:** User asked for the red intro box to have square corners; its 12px
+`border-radius` was removed.
+
+**Title animation:** User asked to use `animation-direction` and `animation-iteration-count`. Put
+them on `.intro h1` (every page): `@keyframes title-pulse` scales 1 to 1.08, 1s, `alternate`, 4
+runs, so it grows and shrinks twice and ends at normal size. Finite on purpose: an endless pulse
+distracts from reading. An even count with `alternate` is needed to end where it started.
+
+**Sidebar:** User said "add sidebar". Put on the four topic pages only: the `.toc` moved into
+`aside.sidebar` (22%, left, `position: sticky; top: 16px`) beside `div.page-content` (74%). The home
+page has no TOC, so it has no sidebar. `align-items: flex-start` is required: without it the
+sidebar stretches to the content's full height and sticky has no room to work. Below 768px it
+stacks on top, unsticky.
+
+**Next:** Tell the partner about the content slips above.
+
+---
+
 ## 2026-11-01 — Menu on partner pages, no h2 bar, home photos for topics 3-4
 
 **Did:** Gave `pages/sweet.html` and `pages/food.html` the shared header and menu, pointed
@@ -67,9 +131,7 @@ Photos are cropped to 16:10 in CSS.
 the license, hence the credits section. Rejected candidates: a "xiaolongbao" photo that was
 really 包子, a cutlet photo of a cook's back, and photos with recognizable faces.
 
-**Watch out:** The video file itself is still missing; only the poster is real.
-
-**Next:** Add `videos/night-market.mp4`, then merge the partner's zip.
+**Next:** Merge the partner's zip.
 
 ---
 
@@ -102,9 +164,7 @@ ul/ol, links, img, video, tables with colspan/rowspan, and a POST form. Filled i
 **Why:** Placeholder SVGs in `images/` stand in for photos so layout can be checked now. The
 form sits on the home page because it is about all four topics.
 
-**Watch out:** `videos/night-market.mp4` does not exist yet. The video shows its poster and
-will not play until a file is added. Git does not track the empty `videos/` folder. Prices in
-the snack table are rough ranges, labeled as such.
+**Watch out:** Prices in the snack table are rough ranges, labeled as such.
 
 **Open:** Real photos and a video. Partner's topics 3-4 (nav links are `href="#"`, home cards
 say 內容製作中).
