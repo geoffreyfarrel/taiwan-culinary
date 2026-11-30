@@ -113,8 +113,9 @@ Every page follows this skeleton:
 - The header, main menu, and footer (`&copy; 2026 台灣美食`) are copied identically onto every page. Only the relative paths and
   which link carries `aria-current="page"` change. Edit all pages together.
 - Every `<th>` has a `scope` (`col`, `row`, `colgroup`, `rowgroup`); html-validate requires it.
-- Each topic page starts with an `.intro` section holding the `h1`, then a `.toc` nav listing
-  the page's sections by `#id`.
+- Each topic page starts with an `.intro` section holding the `h1`. Below it, `div.page-layout`
+  holds `aside.sidebar` (with the `.toc` nav listing the page's sections by `#id`) and
+  `div.page-content` (all the page's other sections).
 - Photos come only from freely licensed sources (Wikimedia Commons or our own). Pages carry no
   credits section (user's choice); the source of each photo is its Commons page.
 
@@ -130,7 +131,7 @@ Every page follows this skeleton:
   (`animation-direction: alternate`, `animation-iteration-count: 4`). Do not spread transforms,
   transitions, or animations to other components.
 - Order the file: base element styles, header and menu, main, then components
-  (intro, cards, tables, form), then the phone-screen `@media` rule, each under a comment
+  (intro, TOC, sidebar layout, cards, tables, form), then the phone-screen `@media` rule, each under a comment
   heading.
 - Use element, class, descendant, and `:hover` selectors. No `id` selectors, no `!important`.
 

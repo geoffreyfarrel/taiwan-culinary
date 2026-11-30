@@ -30,7 +30,8 @@ CSS = `css/style.css`.
 | `<main>` | The main content of the page; only one per page | All pages |
 | `<section>` | A themed group of content with its own heading, e.g. one food category | All pages |
 | `<article>` | One self-contained item that makes sense on its own, e.g. one dish or one topic card | All pages |
-| `<div>` | A box with no meaning, used only to group things for layout (the card grid, form fields) | All pages |
+| `<aside>` | Content beside the main content, e.g. a sidebar; here it holds the table of contents | 小吃, 夜市, 甜點, 各地 |
+| `<div>` | A box with no meaning, used only to group things for layout (the card grid, sidebar layout, form fields) | All pages |
 
 ## HTML — text
 
@@ -159,8 +160,10 @@ CSS = `css/style.css`.
 | --- | --- | --- |
 | `display` | `block` puts an element on its own line; `inline-block` keeps it in the line; `flex` lines children up in a row | Header, menu, card grid, labels |
 | `flex-wrap` | Lets flex items move to the next line when there is no room | Header, card grid |
+| `position` | `sticky` keeps the sidebar in view while the page scrolls; `static` (the default) turns that off on phones | `.sidebar` |
+| `top` | With `position: sticky`, how far from the top of the window the element stops (`16px`) | `.sidebar` |
 | `justify-content` | Spreads flex items out horizontally (`space-between`) | Header, card grid |
-| `align-items` | Lines flex items up vertically (`center`) | Header |
+| `align-items` | Lines flex items up vertically (`center`; `flex-start` keeps the sidebar from stretching to the content's height) | Header, sidebar layout |
 | `@media (max-width: 768px)` | Rules that apply only on narrow (phone) screens | End of CSS |
 
 ## CSS — other

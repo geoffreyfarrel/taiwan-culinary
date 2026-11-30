@@ -129,6 +129,23 @@ section {
   border-radius: 12px;
 }
 
+/* ===== Sidebar layout on topic pages ===== */
+.page-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.sidebar {
+  width: 22%;
+  position: sticky;
+  top: 16px;
+}
+
+.page-content {
+  width: 74%;
+}
+
 /* ===== Food cards ===== */
 .card-list {
   display: flex;
@@ -281,6 +298,20 @@ form {
   }
 
   .card {
+    width: 100%;
+  }
+
+  .page-layout {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    position: static;
+    margin-bottom: 48px;
+  }
+
+  .page-content {
     width: 100%;
   }
 }
