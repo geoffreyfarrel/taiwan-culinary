@@ -134,7 +134,7 @@ CSS = `css/style.css`.
 | `border` | A line around an element: width, style, color | Cards, table cells, inputs |
 | `border-color` | Changes only the color of an existing border | `.button:hover` |
 | `border-top` / `border-bottom` | A line on one side only | Header, footer |
-| `border-radius` | Rounds the corners | Cards, intro, images, inputs, button |
+| `border-radius` | Rounds the corners | Cards, images, inputs, button |
 | `border-collapse` | `collapse` merges the borders of neighboring table cells into one line | `table` |
 | `box-sizing` | `border-box` makes `width` include padding and border, so boxes do not overflow | Cards, inputs |
 | `width` / `max-width` | Sets how wide an element is / the widest it may get | Cards, images, tables, `main` |

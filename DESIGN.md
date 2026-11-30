@@ -58,7 +58,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Value | Used for |
 | --- | --- |
 | 6px radius | Images, inputs |
-| 12px radius | Cards, intro, TOC, form |
+| 12px radius | Cards, TOC, form |
 | 20px radius | Button |
 | 1px solid `#fecaca` | Cards, TOC, table cells, inputs, form, footer top |
 | 1px solid `#b91c1c` | Both buttons, so they are the same height (dark red on primary hover) |
@@ -76,7 +76,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Header | White, 4px red top border, serif site title left, menu right |
 | Footer | White, 1px pink top border, centered muted 14px text: `&copy; 2026 台灣美食` |
 | Nav link | Plain text link; hover = light pink fill + red text |
-| Intro (`.intro`) | First section of every page: red fill, white centered text, holds the `h1` |
+| Intro (`.intro`) | First section of every page: red fill, square corners, white centered text, holds the `h1` |
 | Table of contents (`.toc`) | White bordered box after the intro on topic pages |
 | Card grid (`.card-list`) | Two cards per row (48% wide), one per row below 768px |
 | Food card (`.card`) | White, 1px border, 12px corners; on hover grows to 103% over 0.2s |
