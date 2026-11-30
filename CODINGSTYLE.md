@@ -124,6 +124,8 @@ Every page follows this skeleton:
   colors and sizes directly (`#b91c1c`, `16px`), taking the values from `DESIGN.md`. No CSS
   variables, transitions, transforms, shadows, or advanced selectors (`::marker`,
   `:focus-visible`, attribute selectors).
+- The one exception, asked for by the user: food cards grow on hover with `transform: scale(1.03)`
+  and a `0.2s` `transition`. Do not spread transforms or transitions to other components.
 - Order the file: base element styles, header and menu, main, then components
   (intro, cards, tables, form), then the phone-screen `@media` rule, each under a comment
   heading.

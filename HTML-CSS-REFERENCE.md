@@ -114,7 +114,7 @@ CSS = `css/style.css`.
 | Class `.name` | Styles elements with `class="name"` | `.card`, `.site-header` |
 | Descendant `A B` | Styles B only when it is inside A | `.site-nav a`, `thead th` |
 | Group `A, B` | Applies the same rule to several selectors | `h1, h2, h3` |
-| `:hover` | Styles an element while the mouse is over it | `a:hover`, `.button:hover` |
+| `:hover` | Styles an element while the mouse is over it | `a:hover`, `.button:hover`, `.card:hover` |
 
 ## CSS — color and background
 
@@ -165,5 +165,7 @@ CSS = `css/style.css`.
 
 | Feature | Usage | Used in |
 | --- | --- | --- |
+| `transform` | `scale(1.03)` draws the element 3% bigger without moving its neighbors | `.card:hover` |
+| `transition` | Animates a property change over time (`transform 0.2s`) instead of jumping | `.card` |
 | `cursor` | `pointer` shows the hand cursor | Button |
 | `/* … */` | A CSS comment, used to label each part of the file | Throughout CSS |

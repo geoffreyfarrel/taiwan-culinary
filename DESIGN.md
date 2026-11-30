@@ -78,7 +78,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Intro (`.intro`) | First section of every page: red fill, white centered text, holds the `h1` |
 | Table of contents (`.toc`) | White bordered box after the intro on topic pages |
 | Card grid (`.card-list`) | Two cards per row (48% wide), one per row below 768px |
-| Food card (`.card`) | White, 1px border, 12px corners |
+| Food card (`.card`) | White, 1px border, 12px corners; on hover grows to 103% over 0.2s |
 | Image | Full card width, 250px tall (cropped with `object-fit: cover`), 6px corners, always in a `figure` |
 | Photo files | 800px-wide JPG in `images/`, named after the dish in kebab-case |
 | Table | Full width, white, every cell bordered, red header row |

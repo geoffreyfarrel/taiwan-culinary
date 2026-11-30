@@ -128,6 +128,11 @@ section {
   background-color: #ffffff;
   border: 1px solid #fecaca;
   border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
 }
 
 figure {
