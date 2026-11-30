@@ -4,7 +4,8 @@ Every HTML tag and CSS property used in this site, with what it does.
 Updated in the same change that first uses a new tag or property.
 
 **Used in** — Home = `index.html`, 小吃 = `pages/classic-snacks.html`,
-夜市 = `pages/night-market.html`, CSS = `css/style.css`.
+夜市 = `pages/night-market.html`, 甜點 = `pages/sweet.html`, 各地 = `pages/food.html`,
+CSS = `css/style.css`.
 
 ## HTML — document structure
 
@@ -24,7 +25,7 @@ Updated in the same change that first uses a new tag or property.
 | Tag | Usage | Used in |
 | --- | --- | --- |
 | `<header>` | Top area of the page: site title and navigation | All pages |
-| `<nav>` | A group of navigation links: the main menu, and the on-page table of contents | All pages (menu), 小吃, 夜市 (table of contents) |
+| `<nav>` | A group of navigation links: the main menu, and the on-page table of contents | All pages (menu), topic pages (table of contents) |
 | `<main>` | The main content of the page; only one per page | All pages |
 | `<section>` | A themed group of content with its own heading, e.g. one food category | All pages |
 | `<article>` | One self-contained item that makes sense on its own, e.g. one dish or one topic card | All pages |
@@ -52,8 +53,8 @@ Updated in the same change that first uses a new tag or property.
 | Tag / attribute | Usage | Used in |
 | --- | --- | --- |
 | `<a href="page.html">` | A link to another page of this site | All pages |
-| `<a href="#id">` | A link that jumps to the element with that `id` on the same page | 小吃, 夜市 |
-| `<a href="https://…" target="_blank" rel="noopener">` | A link to another website; `target="_blank"` opens a new tab, `rel="noopener"` keeps that tab from controlling this one | Home |
+| `<a href="#id">` | A link that jumps to the element with that `id` on the same page | 小吃, 夜市, 甜點, 各地 |
+| `<a href="https://…" target="_blank" rel="noopener">` | A link to another website; `target="_blank"` opens a new tab, `rel="noopener"` keeps that tab from controlling this one | Home, 甜點 |
 | `id` | A unique name for an element, used as a jump target and to link a `<label>` to its field | All pages |
 | `<img src alt width height>` | Shows an image; `src` is the file, `alt` describes it for screen readers, `width`/`height` reserve space while it loads | All pages |
 | `<figure>` | Wraps an image or video together with its caption | All pages |
@@ -65,32 +66,34 @@ Updated in the same change that first uses a new tag or property.
 
 | Tag / attribute | Usage | Used in |
 | --- | --- | --- |
-| `<table>` | A table of rows and columns | 小吃, 夜市 |
-| `<caption>` | The table's title | 小吃, 夜市 |
-| `<thead>` | The header rows of the table | 小吃, 夜市 |
-| `<tbody>` | The body (data) rows of the table | 小吃, 夜市 |
+| `<table>` | A table of rows and columns | 小吃, 夜市, 甜點, 各地 |
+| `<caption>` | The table's title | 小吃, 夜市, 甜點, 各地 |
+| `<thead>` | The header rows of the table | 小吃, 夜市, 甜點, 各地 |
+| `<tbody>` | The body (data) rows of the table | 小吃, 夜市, 甜點, 各地 |
 | `<tfoot>` | The footer rows of the table, e.g. a note | 夜市 |
-| `<tr>` | One table row | 小吃, 夜市 |
-| `<th>` | A header cell: describes a column or row | 小吃, 夜市 |
-| `<td>` | A normal data cell | 小吃, 夜市 |
-| `scope` | Tells screen readers what a `<th>` labels: `col`, `row`, `colgroup`, or `rowgroup` | 小吃, 夜市 |
-| `colspan` | Makes a cell stretch across several columns (group titles, the note row) | 小吃, 夜市 |
+| `<tr>` | One table row | 小吃, 夜市, 甜點, 各地 |
+| `<th>` | A header cell: describes a column or row | 小吃, 夜市, 甜點, 各地 |
+| `<td>` | A normal data cell | 小吃, 夜市, 甜點, 各地 |
+| `scope` | Tells screen readers what a `<th>` labels: `col`, `row`, `colgroup`, or `rowgroup` | 小吃, 夜市, 甜點, 各地 |
+| `colspan` | Makes a cell stretch across several columns (group titles, the note row) | 小吃, 夜市, 甜點 |
 | `rowspan` | Makes a cell stretch down several rows (台北 covers two night markets) | 夜市 |
 
 ## HTML — forms
 
 | Tag / attribute | Usage | Used in |
 | --- | --- | --- |
-| `<form action="#" method="post">` | A form; `method="post"` sends the data in the request body. There is no backend, so nothing is saved | Home |
-| `<label for>` | The text name of a field; `for` links it to the field's `id`, so clicking the text selects the field | Home |
-| `<input type="text">` | A one-line text box | Home |
+| `<form action="#" method="post">` | A form; `method="post"` sends the data in the request body. There is no backend, so nothing is saved | Home, 甜點, 各地 |
+| `<label for>` | The text name of a field; `for` links it to the field's `id`, so clicking the text selects the field | Home, 甜點, 各地 |
+| `<input type="text">` | A one-line text box | Home, 甜點, 各地 |
 | `<input type="email">` | A text box that checks the value looks like an email address | Home |
-| `<input type="radio">` | A choice where only one option in the group (same `name`) can be picked | Home |
+| `<input type="radio">` | A choice where only one option in the group (same `name`) can be picked | Home, 甜點, 各地 |
 | `required` | The browser will not submit the form while this field is empty | Home |
-| `<select>` / `<option>` | A dropdown list and its choices | Home |
-| `<div class="radio-group">` | Groups the radio buttons in a box; a `<p>` inside gives the question | Home |
-| `<textarea rows>` | A multi-line text box; `rows` sets its height | Home |
-| `<button type="submit">` | The button that submits the form | Home |
+| `<select>` / `<option>` | A dropdown list and its choices | Home, 甜點, 各地 |
+| `<div class="radio-group">` | Groups the radio buttons in a box; a `<p>` inside gives the question | Home, 甜點, 各地 |
+| `<textarea rows>` | A multi-line text box; `rows` sets its height | Home, 甜點, 各地 |
+| `<button type="submit">` | The button that submits the form | Home, 甜點, 各地 |
+| `<button type="reset">` | The button that clears every field back to its starting value | 甜點, 各地 |
+| `placeholder` | Light hint text shown in an empty field, gone once you type | 甜點, 各地 |
 
 ## HTML — accessibility attributes
 
@@ -98,8 +101,8 @@ Updated in the same change that first uses a new tag or property.
 | --- | --- | --- |
 | `aria-label` | Gives an element a name screen readers announce, e.g. which `<nav>` is the main menu | All pages |
 | `aria-current="page"` | Marks the menu link of the page you are on, for screen readers | All pages |
-| `role="radiogroup"` | Tells screen readers that the radio buttons inside belong together as one question | Home (form) |
-| `aria-labelledby` | Names an element using the text of another element, by its `id` (the radio group uses the question's `<p>`) | Home (form) |
+| `role="radiogroup"` | Tells screen readers that the radio buttons inside belong together as one question | Home, 甜點, 各地 (forms) |
+| `aria-labelledby` | Names an element using the text of another element, by its `id` (the radio group uses the question's `<p>`) | Home, 甜點, 各地 (forms) |
 
 ## CSS — selectors
 

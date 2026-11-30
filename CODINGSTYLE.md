@@ -63,8 +63,8 @@ videos/                 Video files (keep them small)
 ```
 
 - Every page links `css/style.css` with a relative path (`../css/style.css` from `pages/`).
-- Pages 3-4 are the partner's (`pages/sweet.html`, `pages/food.html`). They carry the shared
-  header and menu; their content stays hers and is not rewritten.
+- Pages 3-4 are the partner's (`pages/sweet.html`, `pages/food.html`). They follow this file's
+  page structure and the shared classes; her wording, dishes, links, and images stay hers.
 - When merging the partner's zip: put her pages in `pages/`, move her styles into `style.css`
   (or `css/partner.css` if they clash), and bring them into line with this file and
   `DESIGN.md`.
