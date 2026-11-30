@@ -86,6 +86,16 @@ section {
   margin-bottom: 48px;
 }
 
+/* ===== Footer ===== */
+.site-footer {
+  padding: 16px;
+  background-color: #ffffff;
+  border-top: 1px solid #fecaca;
+  color: #6b4f4f;
+  font-size: 14px;
+  text-align: center;
+}
+
 /* ===== Intro box at the top of each page ===== */
 .intro {
   padding: 48px 32px;

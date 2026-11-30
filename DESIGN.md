@@ -18,12 +18,12 @@ is kept at a beginner level, so values are written directly in each rule (no CSS
 | --- | --- | --- |
 | `#b91c1c` | Red (brand) | Links, `h3`, intro fill, table header, button |
 | `#991b1b` | Dark red | Link and button hover |
-| `#ffffff` | White | Header, cards, TOC, table, form; text on red |
+| `#ffffff` | White | Header, footer, cards, TOC, table, form; text on red |
 | `#fef2f2` | Light pink | Nav hover, table group rows |
 | `#fffbf7` | Cream | Page background |
 | `#fecaca` | Pink border | All borders and dividers |
 | `#450a0a` | Red-brown | Body text |
-| `#6b4f4f` | Muted brown | Captions |
+| `#6b4f4f` | Muted brown | Captions, footer text |
 
 Text on the red intro is white. Light pink on red is too hard to read.
 
@@ -37,7 +37,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Headings | Browser default sizes |
 | Site title | 24px |
 | Body, inputs, button | 16px |
-| Captions | 14px |
+| Captions, footer | 14px |
 
 ## Spacing
 
@@ -47,7 +47,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | 8px | Header top/bottom padding, caption gap |
 | 10px | Nav link, input, and button padding |
 | 12px | Table cell padding |
-| 16px | Card padding, form field gap, phone page padding |
+| 16px | Footer padding, card padding, form field gap, phone page padding |
 | 24px | TOC padding, gap between radio choices |
 | 32px | Page padding, card gap, form padding |
 | 48px | Gap between sections, intro top/bottom padding |
@@ -60,7 +60,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | 6px radius | Images, inputs |
 | 12px radius | Cards, intro, TOC, form |
 | 20px radius | Button |
-| 1px solid `#fecaca` | Cards, TOC, table cells, inputs, form |
+| 1px solid `#fecaca` | Cards, TOC, table cells, inputs, form, footer top |
 
 ## Breakpoints
 
@@ -73,6 +73,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Concern | Rule |
 | --- | --- |
 | Header | White, 4px red top border, serif site title left, menu right |
+| Footer | White, 1px pink top border, centered muted 14px text: `&copy; 2026 台灣美食` |
 | Nav link | Plain text link; hover = light pink fill + red text |
 | Intro (`.intro`) | First section of every page: red fill, white centered text, holds the `h1` |
 | Table of contents (`.toc`) | White bordered box after the intro on topic pages |

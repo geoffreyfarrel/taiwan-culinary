@@ -26,6 +26,7 @@ CSS = `css/style.css`.
 | --- | --- | --- |
 | `<header>` | Top area of the page: site title and navigation | All pages |
 | `<nav>` | A group of navigation links: the main menu, and the on-page table of contents | All pages (menu), topic pages (table of contents) |
+| `<footer>` | Bottom area of the page: the copyright line | All pages |
 | `<main>` | The main content of the page; only one per page | All pages |
 | `<section>` | A themed group of content with its own heading, e.g. one food category | All pages |
 | `<article>` | One self-contained item that makes sense on its own, e.g. one dish or one topic card | All pages |
@@ -39,6 +40,7 @@ CSS = `css/style.css`.
 | `<h2>` | A section heading | All pages |
 | `<h3>` | A heading inside a section, e.g. the name of one dish | All pages |
 | `<p>` | A paragraph of text | All pages |
+| `&copy;` | Character entity that shows the copyright sign © | All pages (footer) |
 
 ## HTML — lists
 
@@ -129,7 +131,7 @@ CSS = `css/style.css`.
 | `margin-top` / `margin-bottom` / `margin-right` | Margin on just one side | Headings, sections, cards, labels |
 | `padding` | Space inside an element, between its content and its border | Header, main, cards, table cells, inputs |
 | `border` | A line around an element: width, style, color | Cards, table cells, inputs |
-| `border-top` / `border-bottom` | A line on one side only | Header |
+| `border-top` / `border-bottom` | A line on one side only | Header, footer |
 | `border-radius` | Rounds the corners | Cards, intro, images, inputs, button |
 | `border-collapse` | `collapse` merges the borders of neighboring table cells into one line | `table` |
 | `box-sizing` | `border-box` makes `width` include padding and border, so boxes do not overflow | Cards, inputs |
@@ -142,7 +144,7 @@ CSS = `css/style.css`.
 | Property | Usage | Used in |
 | --- | --- | --- |
 | `font-family` | Which font to use, with a fallback; headings use a serif font, body a sans-serif font | Body, headings |
-| `font-size` | Text size | Site title, captions, inputs, button |
+| `font-size` | Text size | Site title, footer, captions, inputs, button |
 | `font-weight` | Text thickness; `bold` makes it bold | Labels, table caption |
 | `line-height` | Space between lines of text | Body |
 | `text-align` | Left, center, or right alignment | Intro, captions, table cells |

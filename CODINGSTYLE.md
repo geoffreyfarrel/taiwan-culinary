@@ -110,13 +110,13 @@ Every page follows this skeleton:
 - No inline `style` attributes and no `<style>` blocks. All CSS lives in `css/style.css`.
 - Keep each Chinese paragraph on one source line. A line break inside Chinese text shows up
   as a stray space in the browser.
-- The header and main menu are copied identically onto every page. Only the relative paths and
+- The header, main menu, and footer (`&copy; 2026 台灣美食`) are copied identically onto every page. Only the relative paths and
   which link carries `aria-current="page"` change. Edit all pages together.
 - Every `<th>` has a `scope` (`col`, `row`, `colgroup`, `rowgroup`); html-validate requires it.
 - Each topic page starts with an `.intro` section holding the `h1`, then a `.toc` nav listing
   the page's sections by `#id`.
 - Photos come only from freely licensed sources (Wikimedia Commons or our own). Pages carry no
-  credits section and no footer (user's choice); the source of each photo is its Commons page.
+  credits section (user's choice); the source of each photo is its Commons page.
 
 ### CSS
 
