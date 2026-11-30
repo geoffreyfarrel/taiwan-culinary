@@ -77,6 +77,7 @@ Text on the red intro is white. Light pink on red is too hard to read.
 | Footer | White, 1px pink top border, centered muted 14px text: `&copy; 2026 台灣美食` |
 | Nav link | Plain text link; hover = light pink fill + red text |
 | Intro (`.intro`) | First section of every page: red fill, square corners, white centered text, holds the `h1` |
+| Intro title (`.intro h1`) | On load grows to 108% and back, twice (1s per step, alternate, 4 iterations), then stays still |
 | Table of contents (`.toc`) | White bordered box after the intro on topic pages |
 | Card grid (`.card-list`) | Two cards per row (48% wide), one per row below 768px |
 | Food card (`.card`) | White, 1px border, 12px corners; on hover grows to 103% over 0.2s |

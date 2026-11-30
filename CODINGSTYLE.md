@@ -126,7 +126,9 @@ Every page follows this skeleton:
   `:focus-visible`, attribute selectors).
 - The exceptions, asked for by the user: food cards grow on hover (`transform: scale(1.03)`), and
   buttons grow on hover (`scale(1.05)`) and press in on click (`:active`, `scale(0.95)`), each with
-  a `0.2s` `transition`. Do not spread transforms or transitions to other components.
+  a `0.2s` `transition`; and the intro `h1` pulses on page load with `@keyframes title-pulse`
+  (`animation-direction: alternate`, `animation-iteration-count: 4`). Do not spread transforms,
+  transitions, or animations to other components.
 - Order the file: base element styles, header and menu, main, then components
   (intro, cards, tables, form), then the phone-screen `@media` rule, each under a comment
   heading.

@@ -104,6 +104,23 @@ section {
   text-align: center;
 }
 
+.intro h1 {
+  animation-name: title-pulse;
+  animation-duration: 1s;
+  animation-direction: alternate;
+  animation-iteration-count: 4;
+}
+
+@keyframes title-pulse {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
 /* ===== Table of contents ===== */
 .toc {
   padding: 24px;

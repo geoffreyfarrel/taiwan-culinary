@@ -169,5 +169,10 @@ CSS = `css/style.css`.
 | --- | --- | --- |
 | `transform` | `scale()` draws the element bigger or smaller without moving its neighbors | `.card:hover`, `.button:hover`, `.button:active` |
 | `transition` | Animates a property change over time (`transform 0.2s`) instead of jumping | `.card`, `.button` |
+| `@keyframes` | Names an animation and lists its steps (`from` and `to`) | `title-pulse` |
+| `animation-name` | Which `@keyframes` animation to play | `.intro h1` |
+| `animation-duration` | How long one run of the animation takes (`1s`) | `.intro h1` |
+| `animation-direction` | `alternate` plays forward, then backward, then forward… instead of jumping back to the start | `.intro h1` |
+| `animation-iteration-count` | How many times the animation runs (`4`); `infinite` would never stop | `.intro h1` |
 | `cursor` | `pointer` shows the hand cursor | Button |
 | `/* … */` | A CSS comment, used to label each part of the file | Throughout CSS |
